@@ -1,5 +1,7 @@
 # Linked evidence explorer
 
+[**Open live demo**](https://sydrayyanasif.github.io/graph-rag-intelligence/) · Search the reference collection with word, hybrid or graph retrieval. The Python version also supports importing documents and optional generation with Ollama.
+
 Can a retrieval system follow a reference from a product description to the right operations guide?
 
 Graph expansion placed the target in the top two for **8 of 8** authored queries. Word-only and hybrid retrieval each found **6 of 8**. Mean reciprocal rank at two was 1.000 versus 0.688 for both baselines.
