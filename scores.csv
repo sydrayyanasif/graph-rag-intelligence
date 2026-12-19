@@ -1,0 +1,25 @@
+query,target,method,hit,rr
+Aurora invoices recovery,finch,word,0,0.0
+Aurora invoices recovery,finch,hybrid,0,0.0
+Aurora invoices recovery,finch,graph,1,1.0
+Atlas satellite imagery retention,cedar,word,0,0.0
+Atlas satellite imagery retention,cedar,hybrid,0,0.0
+Atlas satellite imagery retention,cedar,graph,1,1.0
+Nova research papers recovery,reed,word,1,0.5
+Nova research papers recovery,reed,hybrid,1,0.5
+Nova research papers recovery,reed,graph,1,1.0
+Finch retention,finch,word,1,1.0
+Finch retention,finch,hybrid,1,1.0
+Finch retention,finch,graph,1,1.0
+Who processes satellite imagery?,atlas,word,1,1.0
+Who processes satellite imagery?,atlas,hybrid,1,1.0
+Who processes satellite imagery?,atlas,graph,1,1.0
+Which service indexes research papers?,nova,word,1,1.0
+Which service indexes research papers?,nova,hybrid,1,1.0
+Which service indexes research papers?,nova,graph,1,1.0
+Reed recovery,reed,word,1,1.0
+Reed recovery,reed,hybrid,1,1.0
+Reed recovery,reed,graph,1,1.0
+Which logs record recovery?,audit,word,1,1.0
+Which logs record recovery?,audit,hybrid,1,1.0
+Which logs record recovery?,audit,graph,1,1.0
