@@ -1,6 +1,10 @@
 # Linked evidence explorer
 
-[**Open live demo**](https://sydrayyanasif.github.io/graph-rag-intelligence/) · Search the reference collection with word, hybrid or graph retrieval. The Python version also supports importing documents and optional generation with Ollama.
+[**Open live demo**](https://sydrayyanasif.github.io/graph-rag-intelligence/) · [Watch the walkthrough](https://sydrayyanasif.github.io/media/graph-rag-intelligence.mp4)
+
+Try a sample query and select a node to inspect the evidence. Import up to ten local TXT or Markdown files. Use [[guide]] to link to guide.md. Browser results are extracts from the documents. The Python app also supports generation with Ollama.
+
+![Linked documents and their retrieval scores](docs/preview.png)
 
 Can a retrieval system follow a reference from a product description to the right operations guide?
 
